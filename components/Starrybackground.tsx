@@ -22,7 +22,7 @@ export default function StarryBackground(){
                     shape: { type: "circle" },
                 },
             }}
-            className="absolute inset-0 w-full h-full z-0" 
+            className="absolute inset-0 w-full h-full z-0 pointer-events-none" 
         />
     );
 }
