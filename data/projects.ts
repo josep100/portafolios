@@ -29,7 +29,7 @@ export const projects = [
         gitHub: "https://github.com/josep100/Sprint-7.-Context_React_Query.git",
         category: "personal",
         description: "Aplicación web de películas que utiliza la API de TMDB para mostrar un catálogo de películas, consultar sus detalles y descubrir los actores que participan en ellas. Incorpora autenticación de usuarios mediante Firebase Authentication, con funcionalidades de registro e inicio de sesión." ,
-        account: [{id: 1, user: "josep_1000@hotmail.com", pass: "123456Ab_"}],
+        account: [{id: 1, user: "demo19261@hotmail.com", pass: "123456Ab_"}],
         technology: ["react","tailwind", "typescript", "vite"]
     },
     {
@@ -59,6 +59,6 @@ export const projects = [
         title: "IT Academy Wiki",
         category: "collaborative",
         description: "Plataforma web colaborativa orientada al aprendizaje y la práctica de programación mediante retos (Katas). Permite iniciar sesión, crear retos personalizados indicando el lenguaje de programación, descripción, fragmento de código, nivel de dificultad y etiquetas temáticas. Incluye un apartado de clasificación (Leaderboards) para consultar las posiciones, niveles, lenguajes y puntos de los usuarios.",
-        technology: ["react","tailwind", "typescript", "vite"]
+        technology: ["vue","css", "typescript", "node-js", "vite"]
     },
 ];
