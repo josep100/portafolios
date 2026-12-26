@@ -71,8 +71,8 @@ export default function Projects() {
 
                   {account?.map((aco) => (
                     <p key={aco.id} className="flex gap-2 mt-2">
-                      <span>user: {aco.user}</span>
-                      <span>pass: {aco.pass}</span>
+                      <span className="whitespace-nowrap">user: {aco.user}</span>
+                      <span className="whitespace-nowrap">pass: {aco.pass}</span>
                     </p>
                   ))}
                 </div>

@@ -39,6 +39,3 @@ export default function MobileMenu({ isOpen, setIsOpen }: { isOpen: boolean, set
         </div>
     );
 }
-
-
-//flex justify-center items-center gap-8
